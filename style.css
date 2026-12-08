@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5ff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.pricing h1 {
+  font-size: 35px;
+  color: #172554;
+}
+
+.pricing p {
+  margin: 15px 0;
+  color: #64748b;
+}
+
+.billing {
+  margin: 25px;
+}
+
+.billing button {
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  background: white;
+  font-weight: bold;
+}
+
+.billing button.active {
+  background: #2563eb;
+  color: white;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  width: 280px;
+  padding: 35px 25px;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 5px 20px #00000010;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 30px #00000020;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.card h3 {
+  font-size: 30px;
+  color: #2563eb;
+}
+
+.card small {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.card ul {
+  list-style: none;
+  margin: 25px 0;
+}
+
+.card li {
+  padding: 10px;
+  color: #475569;
+}
+
+.choose {
+  width: 100%;
+  padding: 13px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.choose:hover {
+  background: #1d4ed8;
+}
+
+.popular {
+  border: 2px solid #2563eb;
+  transform: scale(1.05);
+}
+
+.badge {
+  background: #2563eb;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 35px 15px;
+  }
+
+  .pricing h1 {
+    font-size: 28px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .popular {
+    transform: none;
+  }
+
+  .popular:hover {
+    transform: translateY(-8px);
+  }
+}

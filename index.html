@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="pricing">
+    <h1>Choose Your Plan</h1>
+    <p>Simple pricing for everyone.</p>
+
+    <div class="billing">
+      <button id="monthly" class="active">Monthly</button>
+      <button id="yearly">Yearly</button>
+    </div>
+
+    <div class="cards">
+
+      <div class="card"
+        data-month="199"
+        data-year="149">
+        <h2>Basic</h2>
+        <h3>₹<span class="price">199</span><small>/month</small></h3>
+        <p>For beginners</p>
+        <ul>
+          <li>5 Projects</li>
+          <li>Basic Support</li>
+          <li>1 GB Storage</li>
+        </ul>
+        <button class="choose">Choose Plan</button>
+      </div>
+
+      <div class="card popular"
+        data-month="499"
+        data-year="399">
+        <span class="badge">POPULAR</span>
+        <h2>Pro</h2>
+        <h3>₹<span class="price">499</span><small>/month</small></h3>
+        <p>For professionals</p>
+        <ul>
+          <li>20 Projects</li>
+          <li>Priority Support</li>
+          <li>10 GB Storage</li>
+        </ul>
+        <button class="choose">Choose Plan</button>
+      </div>
+
+      <div class="card"
+        data-month="999"
+        data-year="799">
+        <span class="badge">BEST VALUE</span>
+        <h2>Premium</h2>
+        <h3>₹<span class="price">999</span><small>/month</small></h3>
+        <p>For businesses</p>
+        <ul>
+          <li>Unlimited Projects</li>
+          <li>24/7 Support</li>
+          <li>100 GB Storage</li>
+        </ul>
+        <button class="choose">Choose Plan</button>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
